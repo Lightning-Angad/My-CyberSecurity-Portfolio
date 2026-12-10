@@ -1,0 +1,1 @@
+academy{s4n1ty_v3r1f13d_c6c4f6c7}
