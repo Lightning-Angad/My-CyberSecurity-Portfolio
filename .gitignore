@@ -7,8 +7,7 @@
 .venv/
 .vscode/
 .obsidian/
-roughWORK/
-templates/
+privateSpace/
 
 # Keep Markdown files visible unless their parent directory is ignored.
 !**/*.md
