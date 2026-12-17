@@ -124,8 +124,61 @@ I can write things into "myfile"
 # ==🟣Mod3 - Windows and AD Fundamentals==
 
 ## > ==🔵Windows Fundamentals Pt-1==
-hii
+### => Windows Edition
+### => Introduction to Windows
+### => The Desktop (GUI)
+- The Desktop
+- Start Menu
+- Search Box (Cortana)
+- Task View
+- Taskbar
+- Toolbars
+- Notification Area
+### => The File System
+The file system used in modern versions of  Windows  is the **New Technology File System** or simply **NTFS**. In case of a failure, NTFS can automatically repair the folders/files on disk using information stored in a log file, not possible with traditional **FAT16/FAT32** (File Allocation Table) and **HPFS** (High Performance File System).
+
+On NTFS volumes, you can set permissions that grant or deny access to files and folders which are:
+- **Full control**
+- **Modify**
+- **Read & Execute**
+- **List folder contents**
+- **Read**
+- **Write**
+ 
+Alternate Data Streams  (ADS) is a file attribute specific to Windows  NTFS  (New Technology File System), where every file has at least one data stream ( `$DATA` ), and ADS allows files to contain more than one stream of data.
+
+### => The Windows\System32 Folders
+Environment variables store information about the operating system environment. This information includes details such as the operating system path, the number of processors used by the operating system, and the location of temporary folders.
+
+### => User Accounts, Profiles, and Permissions
+User accounts can be one of two types on a typical local Windows system: **Administrator** & **Standard User**.
+- *An Administrator* can make changes to the system: add users, delete users, modify groups, modify settings on the system, etc. 
+- *A Standard User* can only make changes to folders/files attributed to the user & can't perform system-level changes, such as install programs.
+
+Another way to access this information by using **Local User and Group Management**. Run > Type `lusrmgr.msc`.
+
+### => User Account Control
+To protect the local user with privileges such as surfing the Internet, working on a Word document, etc. which increases the risk of system compromise because it makes it easier for malware to infect the system, Microsoft introduced **User Account Control** (UAC). It works as when a user with an account type of administrator logs into a system, the current session doesn't run with elevated permissions. When an operation requiring higher-level privileges needs to execute, the user will be prompted to confirm if they permit the operation to run.
+
+### => Settings and the Control Panel
+### => Task Manager
+### => Conclusion
 
 ---
 ---
 
+## > ==🔵Windows Fundamentals Pt-2==
+### => Introduction
+### => System Configuration and Advanced System Settings
+The **System Configuration** utility (`MSConfig`) is for advanced troubleshooting, and its main purpose is to help diagnose startup issues.
+
+The utility has five tabs across the top:
+- General
+- Boot
+- Services
+- Startup
+- Tools
+### => Conclusion
+
+---
+---
